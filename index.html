@@ -127,8 +127,9 @@ h2.display{font-size:clamp(2rem,4.6vw,3.4rem);margin:12px 0 16px}
 .dstep .b{color:var(--muted)} .dstep .b strong{color:var(--text)}
 table{width:100%;border-collapse:collapse;margin-top:30px;border-radius:16px;overflow:hidden}
 .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:16px;margin-top:30px;-webkit-overflow-scrolling:touch}
-.table-wrap table{margin-top:0;min-width:640px;border-radius:0}
-th:first-child,td:first-child{position:sticky;left:0;background:var(--bg2);z-index:2;box-shadow:10px 0 14px rgba(0,0,0,.35)}
+.table-wrap table{margin-top:0;min-width:640px;border-radius:0;border-collapse:separate;border-spacing:0}
+th:first-child,td:first-child{position:sticky;left:0;min-width:118px;background:#04120A;z-index:3;box-shadow:10px 0 14px rgba(0,0,0,.35)}
+thead th:first-child{z-index:4;background:#071a0e}
 .nowrap{white-space:nowrap}
 th,td{padding:15px 18px;text-align:left;border-bottom:1px solid var(--line);font-size:.97rem}
 th{background:rgba(16,240,122,.07);font-family:'JetBrains Mono',monospace;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase}
